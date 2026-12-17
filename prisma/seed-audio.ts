@@ -35,6 +35,10 @@ const API_URL = (
   'http://localhost:3001'
 ).replace(/\/+$/, '') + '/api/v1';
 
+const DOWNLOAD_TIMEOUT_MS = Number(process.env.SEED_DOWNLOAD_TIMEOUT_MS ?? 90000);
+const DOWNLOAD_ATTEMPTS = Number(process.env.SEED_DOWNLOAD_ATTEMPTS ?? 4);
+const DOWNLOAD_RETRY_DELAY_MS = Number(process.env.SEED_DOWNLOAD_RETRY_DELAY_MS ?? 5000);
+
 const CATALOG_PATH = path.join(__dirname, 'seed-data', 'catalog.json');
 const CACHE_DIR = path.join(os.tmpdir(), 'soundwave-seed-assets');
 const POLL_INTERVAL_MS = 2000;
@@ -139,6 +143,39 @@ function sha256File(file: string): Promise<string> {
   });
 }
 
+/**
+ * fetch with a hard timeout (AbortSignal) and bounded retries.
+ * Wikimedia's CDN occasionally stalls connections mid-transfer after large
+ * burst downloads; without a timeout the whole ingestion hangs forever on a
+ * dead socket. Every attempt restarts the transfer from scratch (files are
+ * buffered in memory and checksum-verified afterwards).
+ */
+async function fetchResilient(
+  url: string,
+  init?: RequestInit,
+  label = url,
+): Promise<Response> {
+  let lastErr: unknown;
+  for (let attempt = 1; attempt <= DOWNLOAD_ATTEMPTS; attempt++) {
+    try {
+      const res = await fetch(url, {
+        ...init,
+        signal: AbortSignal.timeout(DOWNLOAD_TIMEOUT_MS),
+      });
+      return res;
+    } catch (err) {
+      lastErr = err;
+      const reason =
+        err instanceof Error && err.name === 'TimeoutError' ? 'timeout' : (err as Error).message;
+      if (attempt < DOWNLOAD_ATTEMPTS) {
+        warn(`${label}: attempt ${attempt}/${DOWNLOAD_ATTEMPTS} failed (${reason}); retrying`);
+        await new Promise((r) => setTimeout(r, DOWNLOAD_RETRY_DELAY_MS * attempt));
+      }
+    }
+  }
+  throw new Error(`${label}: all ${DOWNLOAD_ATTEMPTS} attempts failed (${String(lastErr)})`);
+}
+
 async function downloadPinned(track: CatalogTrack): Promise<string> {
   const audio = track.audio!;
   fs.mkdirSync(CACHE_DIR, { recursive: true });
@@ -152,7 +189,7 @@ async function downloadPinned(track: CatalogTrack): Promise<string> {
   }
 
   log(`downloading ${audio.commonsPage}`);
-  const res = await fetch(audio.sourceUrl, { headers: { 'User-Agent': DOWNLOAD_UA } });
+  const res = await fetchResilient(audio.sourceUrl, { headers: { 'User-Agent': DOWNLOAD_UA } });
   if (!res.ok) {
     throw new Error(`Asset download failed (${res.status}) for ${track.key}: ${audio.sourceUrl}`);
   }
@@ -206,7 +243,7 @@ async function waitForProcessing(
 
 /** Follow the stable public URL and confirm real audio bytes come back. */
 async function verifyPlayback(trackId: string): Promise<void> {
-  const res = await fetch(`${API_URL}/uploads/tracks/${trackId}/audio`, { redirect: 'follow' });
+  const res = await fetchResilient(`${API_URL}/uploads/tracks/${trackId}/audio`, { redirect: 'follow' });
   const buf = Buffer.from(await res.arrayBuffer());
   if (res.status !== 200 || buf.byteLength < 1000) {
     throw new Error(`playback verification failed (HTTP ${res.status}, ${buf.byteLength} bytes)`);
