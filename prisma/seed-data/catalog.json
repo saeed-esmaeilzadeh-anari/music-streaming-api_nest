@@ -1,0 +1,1011 @@
+{
+  "seedNamespace": "soundwave-catalog-seed-20261217",
+  "reservedEmailDomain": "catalog.soundwave.example",
+  "genres": [
+    {
+      "slug": "pop",
+      "name": "Pop",
+      "description": "Catch melodies and contemporary songcraft."
+    },
+    {
+      "slug": "rock",
+      "name": "Rock",
+      "description": "Guitars, bands and amplified energy."
+    },
+    {
+      "slug": "hip-hop",
+      "name": "Hip-Hop",
+      "description": "Rhythm, rhyme and beat-driven storytelling."
+    },
+    {
+      "slug": "electronic",
+      "name": "Electronic",
+      "description": "Synthesizers, sequencers and studio-built sound."
+    },
+    {
+      "slug": "jazz",
+      "name": "Jazz",
+      "description": "Improvisation, swing and expressive harmony."
+    },
+    {
+      "slug": "classical",
+      "name": "Classical",
+      "description": "Orchestral, chamber and piano masterworks."
+    },
+    {
+      "slug": "ambient",
+      "name": "Ambient",
+      "description": "Atmospheric, spacious and textural listening."
+    },
+    {
+      "slug": "folk",
+      "name": "Folk",
+      "description": "Acoustic traditions and songwriting."
+    },
+    {
+      "slug": "blues",
+      "name": "Blues",
+      "description": "Twelve bars, bent notes and deep feeling."
+    }
+  ],
+  "artists": [
+    {
+      "key": "beethoven",
+      "stageName": "Ludwig van Beethoven",
+      "username": "catalog-beethoven",
+      "email": "beethoven@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Ludwig van Beethoven (1770-1827) was a German composer and pianist based in Vienna, widely regarded as a pivotal figure who carried music from the Classical era into the Romantic era. His catalogue spans nine symphonies, thirty-two piano sonatas, string quartets, concertos and one opera. Soundwave's profile presents historical catalogue information only; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg",
+        "license": "Public domain",
+        "sha256": "8ce5e2ffdc2190766d64ec2378ade480723dde2d677b37c25bded2de11a58c21",
+        "bytes": 1004262
+      },
+      "portraitCredit": "Portrait of Beethoven, public-domain artwork via Wikimedia Commons."
+    },
+    {
+      "key": "mozart",
+      "stageName": "Wolfgang Amadeus Mozart",
+      "username": "catalog-mozart",
+      "email": "mozart@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Wolfgang Amadeus Mozart (1756-1791) was an Austrian composer of the Classical era whose output of more than 600 works includes symphonies, concertos, operas and chamber music. This Soundwave profile is a historical catalogue entry; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wolfgang-amadeus-mozart_1.jpg",
+        "license": "Public domain",
+        "sha256": "541e57f7ad84a0e535d0ed6595a77a767dd160c98f3e66ffc97cb29395745ffa",
+        "bytes": 1104001
+      },
+      "portraitCredit": "Portrait of Mozart, public-domain artwork via Wikimedia Commons."
+    },
+    {
+      "key": "chopin",
+      "stageName": "Frederic Chopin",
+      "username": "catalog-chopin",
+      "email": "chopin@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Frederic Chopin (1810-1849) was a Polish composer and virtuoso pianist who spent most of his career in Paris. Almost all of his works are for solo piano - nocturnes, mazurkas, polonaises, ballades, etudes and sonatas. This Soundwave profile is a historical catalogue entry; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Eugène_Delacroix_-_Frédéric_Chopin_-_WGA06194.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Eug%C3%A8ne_Delacroix_-_Fr%C3%A9d%C3%A9ric_Chopin_-_WGA06194.jpg",
+        "license": "Public domain",
+        "sha256": "5a648ff8116280f5cd8539554fbff38caf43e8a11c872f57709a3b271cc28d7b",
+        "bytes": 123618
+      },
+      "portraitCredit": "Frederic Chopin, sketch by Eugene Delacroix (public domain) via Wikimedia Commons."
+    },
+    {
+      "key": "bach",
+      "stageName": "Johann Sebastian Bach",
+      "username": "catalog-bach",
+      "email": "bach@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Johann Sebastian Bach (1685-1750) was a German composer of the Baroque era, celebrated for the Brandenburg Concertos, the Goldberg Variations, the Well-Tempered Clavier, cantatas and passions. This Soundwave profile is a historical catalogue entry; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Johann_Sebastian_Bach.jpg",
+        "license": "Public domain",
+        "sha256": "f57aa957609b859be8f1a45fed054bbf1022ac81e13b158f663c0c4f67f8b71b",
+        "bytes": 630150
+      },
+      "portraitCredit": "Portrait of J.S. Bach, public-domain artwork via Wikimedia Commons."
+    },
+    {
+      "key": "vivaldi",
+      "stageName": "Antonio Vivaldi",
+      "username": "catalog-vivaldi",
+      "email": "vivaldi@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Antonio Vivaldi (1678-1741) was an Italian Baroque composer, violinist and Venetian priest known as 'the Red Priest'. His concertos - most famously The Four Seasons - shaped the development of concerto form across Europe. This Soundwave profile is a historical catalogue entry; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Antonio_Vivaldi.jpg",
+        "license": "Public domain",
+        "sha256": "e343e3e2c2d5233d163d2502613e8b5f2537b3f2e89a0dc4d491cb054aaed599",
+        "bytes": 228807
+      },
+      "portraitCredit": "Portrait of Antonio Vivaldi, public-domain artwork via Wikimedia Commons."
+    },
+    {
+      "key": "grieg",
+      "stageName": "Edvard Grieg",
+      "username": "catalog-grieg",
+      "email": "grieg@catalog.soundwave.example",
+      "role": "ARTIST",
+      "genres": [
+        "classical"
+      ],
+      "bio": "Edvard Grieg (1843-1907) was a Norwegian composer whose Peer Gynt suites and Lyric Pieces wove Norwegian folk melody into European Romantic music. This Soundwave profile is a historical catalogue entry; the recordings published here are public-domain performances and are not managed or endorsed by any estate.",
+      "portrait": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_accompanying_his_Wife.jpg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Edvard_Grieg_accompanying_his_Wife.jpg",
+        "license": "Public domain",
+        "sha256": "7cabafffe0df60fe7bbea312f51b6b86cea1257997c34c932ddda80c232d7984",
+        "bytes": 697702
+      },
+      "portraitCredit": "Edvard Grieg accompanying his wife Nina, painting by Peder Severin Kroyer (public domain) via Wikimedia Commons."
+    }
+  ],
+  "albums": [
+    {
+      "key": "beethoven-symphony-5",
+      "artistKey": "beethoven",
+      "title": "Symphony No. 5 in C minor, Op. 67",
+      "type": "ALBUM",
+      "releaseDate": "1808-12-22",
+      "dateNote": "Date of the documented premiere (22 December 1808) recorded on the Commons file pages.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    },
+    {
+      "key": "beethoven-sonata-8",
+      "artistKey": "beethoven",
+      "title": "Piano Sonata No. 8 'Pathetique', Op. 13",
+      "type": "ALBUM",
+      "releaseDate": "1799-01-01",
+      "dateNote": "Year of first publication (1799, Vienna); month/day precision not documented, so 1 January is a placeholder convention.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    },
+    {
+      "key": "mozart-symphony-40",
+      "artistKey": "mozart",
+      "title": "Symphony No. 40 in G minor, K. 550",
+      "type": "ALBUM",
+      "releaseDate": "1788-07-25",
+      "dateNote": "Documented completion date of the autograph score (25 July 1788).",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    },
+    {
+      "key": "mozart-nachtmusik-romanze",
+      "artistKey": "mozart",
+      "title": "Eine kleine Nachtmusik, K. 525 - Romanze",
+      "type": "SINGLE",
+      "releaseDate": "1787-08-10",
+      "dateNote": "Documented completion date of the serenade recorded in Mozart's own catalogue (10 August 1787).",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    },
+    {
+      "key": "chopin-sonata-2",
+      "artistKey": "chopin",
+      "title": "Piano Sonata No. 2 in B-flat minor, Op. 35",
+      "type": "ALBUM",
+      "releaseDate": "1839-01-01",
+      "dateNote": "Year the sonata was completed at Nohant (1839); month/day precision not documented.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Performed by Paul Pitman; public-domain recording (2003) via Wikimedia Commons."
+    },
+    {
+      "key": "chopin-nocturne-op9-2",
+      "artistKey": "chopin",
+      "title": "Nocturne No. 2 in E-flat major, Op. 9",
+      "type": "SINGLE",
+      "releaseDate": "1832-01-01",
+      "dateNote": "Year the Op. 9 nocturnes were published (1832); month/day precision not documented.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Performed by Peter Johnston; CC0 recording via Wikimedia Commons."
+    },
+    {
+      "key": "bach-goldberg-aria",
+      "artistKey": "bach",
+      "title": "Goldberg Variations, BWV 988: Aria",
+      "type": "SINGLE",
+      "releaseDate": "1741-01-01",
+      "dateNote": "Year of publication as Part IV of the Clavier-Uebung (1741); month/day precision not documented.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    },
+    {
+      "key": "vivaldi-spring",
+      "artistKey": "vivaldi",
+      "title": "The Four Seasons, RV 269 'Spring'",
+      "type": "ALBUM",
+      "releaseDate": "1725-01-01",
+      "dateNote": "Year of publication in 'Il cimento dell'armonia e dell'inventione', Op. 8 (1725).",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Performed by The Modena Chamber Orchestra; released to the public domain (PDM-owner) via Wikimedia Commons."
+    },
+    {
+      "key": "grieg-peer-gynt-1",
+      "artistKey": "grieg",
+      "title": "Peer Gynt Suite No. 1, Op. 46",
+      "type": "ALBUM",
+      "releaseDate": "1876-01-01",
+      "dateNote": "Year of the Peer Gynt premiere with Grieg's incidental music (1876); the concert suite was published later.",
+      "genres": [
+        "classical"
+      ],
+      "recordingCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page."
+    }
+  ],
+  "tracks": [
+    {
+      "key": "beethoven-sym-5-i",
+      "albumKey": "beethoven-symphony-5",
+      "artistKey": "beethoven",
+      "title": "I. Allegro con brio",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_i._allegro_con_brio.ogg",
+        "sha256": "663cfa62707be850a51ec8cd7b51b95595a9ee010f3eefea16e1dd46d54a9d95",
+        "bytes": 8824613,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public domain",
+        "expectedDurationSec": 500,
+        "fileName": "Ludwig-van-Beethoven---symphony-no.-5-in-c-minor,-op.-67---i.-allegro-con-brio.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sym-5-ii",
+      "albumKey": "beethoven-symphony-5",
+      "artistKey": "beethoven",
+      "title": "II. Andante con moto",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_ii._andante_con_moto.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_ii._andante_con_moto.ogg",
+        "sha256": "9a6484efccdbcab258a98ef11c73456a570f6cea289f4ac94b29ac364ebee00b",
+        "bytes": 10600529,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public domain",
+        "expectedDurationSec": 599,
+        "fileName": "Ludwig-van-Beethoven---symphony-no.-5-in-c-minor,-op.-67---ii.-andante-con-moto.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sym-5-iii",
+      "albumKey": "beethoven-symphony-5",
+      "artistKey": "beethoven",
+      "title": "III. Allegro",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_iii._allegro.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_iii._allegro.ogg",
+        "sha256": "3dfa8334113e18ece1892564c3e6656bcaf784a79c7bf34f5942f9e61bc0b507",
+        "bytes": 5838164,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public domain",
+        "expectedDurationSec": 336,
+        "fileName": "Ludwig-van-Beethoven---symphony-no.-5-in-c-minor,-op.-67---iii.-allegro.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sym-5-iv",
+      "albumKey": "beethoven-symphony-5",
+      "artistKey": "beethoven",
+      "title": "IV. Allegro",
+      "trackNumber": 4,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_iv._allegro.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor%2C_op._67_-_iv._allegro.ogg",
+        "sha256": "e8ef66ab6190c9c366cc62f7e13e13a47c99193657aee3c2e0b5c696ead3d126",
+        "bytes": 12415500,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public domain",
+        "expectedDurationSec": 707,
+        "fileName": "Ludwig-van-Beethoven---symphony-no.-5-in-c-minor,-op.-67---iv.-allegro.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sonata-8-i",
+      "albumKey": "beethoven-sonata-8",
+      "artistKey": "beethoven",
+      "title": "I. Grave - Allegro di molto e con brio",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_I._Grave_-_Allegro_di_molto_e_con_brio.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Beethoven%2C_Sonata_No._8_in_C_Minor_Pathetique%2C_Op._13_-_I._Grave_-_Allegro_di_molto_e_con_brio.ogg",
+        "sha256": "43039492c574d60a23405ede80714aa026be0242014453821d2ebfaf45924ee2",
+        "bytes": 10222065,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "CC0",
+        "expectedDurationSec": 420,
+        "fileName": "Beethoven,-Sonata-No.-8-in-C-Minor-Pathetique,-Op.-13---I.-Grave---Allegro-di-molto-e-con-brio.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sonata-8-ii",
+      "albumKey": "beethoven-sonata-8",
+      "artistKey": "beethoven",
+      "title": "II. Adagio cantabile",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_II._Adagio_cantabile.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Beethoven%2C_Sonata_No._8_in_C_Minor_Pathetique%2C_Op._13_-_II._Adagio_cantabile.ogg",
+        "sha256": "96868eb250651f50522de6277528625172c8af78e238ff3b59dfc31004eb466a",
+        "bytes": 7450009,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "CC0",
+        "expectedDurationSec": 298,
+        "fileName": "Beethoven,-Sonata-No.-8-in-C-Minor-Pathetique,-Op.-13---II.-Adagio-cantabile.ogg.ogg"
+      }
+    },
+    {
+      "key": "beethoven-sonata-8-iii",
+      "albumKey": "beethoven-sonata-8",
+      "artistKey": "beethoven",
+      "title": "III. Rondo - Allegro",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_III._Rondo_-_Allegro.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Beethoven%2C_Sonata_No._8_in_C_Minor_Pathetique%2C_Op._13_-_III._Rondo_-_Allegro.ogg",
+        "sha256": "d14a3f33a6e46961eb2035dbef5fff010e88eaa5ae21fc488ed340b69bf4ad7c",
+        "bytes": 6646486,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "CC0",
+        "expectedDurationSec": 275,
+        "fileName": "Beethoven,-Sonata-No.-8-in-C-Minor-Pathetique,-Op.-13---III.-Rondo---Allegro.ogg.ogg"
+      }
+    },
+    {
+      "key": "mozart-sym-40-i",
+      "albumKey": "mozart-symphony-40",
+      "artistKey": "mozart",
+      "title": "I. Molto allegro",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_I._Molto_allegro_%28Musopen_Symphony%29.flac",
+        "sha256": "e291748465d6a8972b79ea60e075bab56dc845eca48d6abcdc3d49f87144f005",
+        "bytes": 65272320,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 359,
+        "fileName": "Mozart---Symphony-No.-40-in-G-minor,-K550---I.-Molto-allegro-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "mozart-sym-40-ii",
+      "albumKey": "mozart-symphony-40",
+      "artistKey": "mozart",
+      "title": "II. Andante",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_II._Andante_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_II._Andante_%28Musopen_Symphony%29.flac",
+        "sha256": "ae3e45623e02b8b7417a174f1f4ce1c50f01f28fa213049e7e38ac5ceb88fd58",
+        "bytes": 75011718,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 456,
+        "fileName": "Mozart---Symphony-No.-40-in-G-minor,-K550---II.-Andante-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "mozart-sym-40-iii",
+      "albumKey": "mozart-symphony-40",
+      "artistKey": "mozart",
+      "title": "III. Menuetto. Allegretto",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_III._Menuetto._Allegretto_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_III._Menuetto._Allegretto_%28Musopen_Symphony%29.flac",
+        "sha256": "3f0cf2bb5938f2986b1a29503e35d05b4e6ee55512ff16fa255457c3540b1120",
+        "bytes": 46611265,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 273,
+        "fileName": "Mozart---Symphony-No.-40-in-G-minor,-K550---III.-Menuetto.-Allegretto-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "mozart-sym-40-iv",
+      "albumKey": "mozart-symphony-40",
+      "artistKey": "mozart",
+      "title": "IV. Finale. Allegro assai",
+      "trackNumber": 4,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_IV._Finale._Allegro_assai_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mozart_-_Symphony_No._40_in_G_minor%2C_K550_-_IV._Finale._Allegro_assai_%28Musopen_Symphony%29.flac",
+        "sha256": "41c293db57f1a9f62836d87c6eddf04854057a4ba1b467f8e91b50d7cdcdf1d8",
+        "bytes": 52487841,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 285,
+        "fileName": "Mozart---Symphony-No.-40-in-G-minor,-K550---IV.-Finale.-Allegro-assai-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "mozart-nachtmusik-romanze",
+      "albumKey": "mozart-nachtmusik-romanze",
+      "artistKey": "mozart",
+      "title": "Romanze",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Mozart_-_Serenade_No._13_for_strings_in_G_major,_K._525_-_Romanze.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mozart_-_Serenade_No._13_for_strings_in_G_major%2C_K._525_-_Romanze.ogg",
+        "sha256": "0f7407172e8aa63d67277971f7e72c7f9a11aa291315a63b4cade9827e66268f",
+        "bytes": 2249229,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public domain",
+        "expectedDurationSec": 266,
+        "fileName": "Mozart---Serenade-No.-13-for-strings-in-G-major,-K.-525---Romanze.ogg.ogg"
+      }
+    },
+    {
+      "key": "chopin-sonata-2-i",
+      "albumKey": "chopin-sonata-2",
+      "artistKey": "chopin",
+      "title": "I. Grave - Doppio movimento",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by Paul Pitman; public-domain recording (2003) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_I_grave_doppio_movimento.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_I_grave_doppio_movimento.ogg",
+        "sha256": "66f531d116f4c6ff29ecf209b48b1b4cf4937417d9e38b94c2731f7c37e1e1e9",
+        "bytes": 11525318,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public Domain",
+        "expectedDurationSec": 469,
+        "fileName": "Chopin-Pitman-sonata-no-2-in-b-flat-minor-funeral-march-I-grave-doppio-movimento.ogg.ogg"
+      }
+    },
+    {
+      "key": "chopin-sonata-2-ii",
+      "albumKey": "chopin-sonata-2",
+      "artistKey": "chopin",
+      "title": "II. Scherzo",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by Paul Pitman; public-domain recording (2003) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_II_scherzo.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_II_scherzo.ogg",
+        "sha256": "8b4e930da18d4256a2bfa526303b78d2b7ec8dbcaa38c3ce84e5782f6ce38766",
+        "bytes": 10590819,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public Domain",
+        "expectedDurationSec": 459,
+        "fileName": "Chopin-Pitman-sonata-no-2-in-b-flat-minor-funeral-march-II-scherzo.ogg.ogg"
+      }
+    },
+    {
+      "key": "chopin-sonata-2-iii",
+      "albumKey": "chopin-sonata-2",
+      "artistKey": "chopin",
+      "title": "III. Marche funebre. Lento",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by Paul Pitman; public-domain recording (2003) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_III_marche_funebre_lento.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_III_marche_funebre_lento.ogg",
+        "sha256": "e43e9d488bd1eafb6d591af299d1398ca6917056cbe67f3801557ce6031a5f80",
+        "bytes": 12978873,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public Domain",
+        "expectedDurationSec": 552,
+        "fileName": "Chopin-Pitman-sonata-no-2-in-b-flat-minor-funeral-march-III-marche-funebre-lento.ogg.ogg"
+      }
+    },
+    {
+      "key": "chopin-sonata-2-iv",
+      "albumKey": "chopin-sonata-2",
+      "artistKey": "chopin",
+      "title": "IV. Finale. Presto",
+      "trackNumber": 4,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by Paul Pitman; public-domain recording (2003) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_IV_presto.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_IV_presto.ogg",
+        "sha256": "25a8d4af547d9c7c8d0fc6eaec594bcafb7571fe6e5ccf20528ab4331eb3bbdd",
+        "bytes": 3105074,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "Public Domain",
+        "expectedDurationSec": 125,
+        "fileName": "Chopin-Pitman-sonata-no-2-in-b-flat-minor-funeral-march-IV-presto.ogg.ogg"
+      }
+    },
+    {
+      "key": "chopin-nocturne-op9-2",
+      "albumKey": "chopin-nocturne-op9-2",
+      "artistKey": "chopin",
+      "title": "Nocturne in E-flat major, Op. 9 No. 2",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by Peter Johnston (CC0) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Chopin_Nocturne_No._2_in_E_Flat_Major,_Op._9.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chopin_Nocturne_No._2_in_E_Flat_Major%2C_Op._9.ogg",
+        "sha256": "93e15e61baacdf129f21eacf8404ae5c2bd0f41e0256319597de54c40aa1cb22",
+        "bytes": 2193822,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "CC0",
+        "expectedDurationSec": 259,
+        "fileName": "Chopin-Nocturne-No.-2-in-E-Flat-Major,-Op.-9.ogg.ogg"
+      }
+    },
+    {
+      "key": "bach-goldberg-aria",
+      "albumKey": "bach-goldberg-aria",
+      "artistKey": "bach",
+      "title": "Aria",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Bach,_Goldberg_Variations,_Aria_(Musopen_version).ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Bach%2C_Goldberg_Variations%2C_Aria_%28Musopen_version%29.ogg",
+        "sha256": "b5f9cd0939b66b133b29e03a6d149dd23770bd53b8ccb0e306495024538422e2",
+        "bytes": 7744763,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "CC0",
+        "expectedDurationSec": 287,
+        "fileName": "Bach,-Goldberg-Variations,-Aria-(Musopen-version).ogg.ogg"
+      }
+    },
+    {
+      "key": "vivaldi-spring-i",
+      "albumKey": "vivaldi-spring",
+      "artistKey": "vivaldi",
+      "title": "I. Allegro",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by The Modena Chamber Orchestra; public-domain release (PDM-owner) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi's_Spring,_RV_269_-_I._Allegro.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_I._Allegro.ogg",
+        "sha256": "be981b99147f3521362f008a48311b008dac5dbd9727d9d818f07e0ed9e3bd91",
+        "bytes": 4361343,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "PDM-owner",
+        "expectedDurationSec": 214,
+        "fileName": "The-Modena-Chamber-Orchestra---Vivaldi's-Spring,-RV-269---I.-Allegro.ogg.ogg"
+      }
+    },
+    {
+      "key": "vivaldi-spring-ii",
+      "albumKey": "vivaldi-spring",
+      "artistKey": "vivaldi",
+      "title": "II. Largo",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by The Modena Chamber Orchestra; public-domain release (PDM-owner) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi's_Spring,_RV_269_-_II._Largo.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_II._Largo.ogg",
+        "sha256": "fe89e45826bb795b8d4addb06abc7194716f8e709ea1d9c8da00a33ad77ca536",
+        "bytes": 3543154,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "PDM-owner",
+        "expectedDurationSec": 179,
+        "fileName": "The-Modena-Chamber-Orchestra---Vivaldi's-Spring,-RV-269---II.-Largo.ogg.ogg"
+      }
+    },
+    {
+      "key": "vivaldi-spring-iii",
+      "albumKey": "vivaldi-spring",
+      "artistKey": "vivaldi",
+      "title": "III. Allegro (Danza pastorale)",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Performed by The Modena Chamber Orchestra; public-domain release (PDM-owner) via Wikimedia Commons.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi's_Spring,_RV_269_-_III._Allegro.ogg",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Spring%2C_RV_269_-_III._Allegro.ogg",
+        "sha256": "69f8cb270df98bd1be92e389c5d8d2fbbf752d7116382cee99509e9eeb2996a4",
+        "bytes": 5358276,
+        "mime": "application/ogg",
+        "ext": "ogg",
+        "license": "PDM-owner",
+        "expectedDurationSec": 258,
+        "fileName": "The-Modena-Chamber-Orchestra---Vivaldi's-Spring,-RV-269---III.-Allegro.ogg.ogg"
+      }
+    },
+    {
+      "key": "grieg-peer-gynt-1-i",
+      "albumKey": "grieg-peer-gynt-1",
+      "artistKey": "grieg",
+      "title": "I. Morning Mood",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_I._Morning_Mood_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_I._Morning_Mood_%28Musopen_Symphony%29.flac",
+        "sha256": "b667041ee4766e81b77e062e8fb1861c8aae418b4747fb0e3fec1dc0c80e3292",
+        "bytes": 39347119,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 229,
+        "fileName": "Grieg---Peer-Gynt-Suite-No.-1,-Op.-46---I.-Morning-Mood-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "grieg-peer-gynt-1-ii",
+      "albumKey": "grieg-peer-gynt-1",
+      "artistKey": "grieg",
+      "title": "II. The Death of Aase",
+      "trackNumber": 2,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_II._The_Death_of_Aase_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_II._The_Death_of_Aase_%28Musopen_Symphony%29.flac",
+        "sha256": "5010b1911dd02d63731c21cb6ecd7914a7cdb17acf844a6418264716ce562335",
+        "bytes": 43766391,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 274,
+        "fileName": "Grieg---Peer-Gynt-Suite-No.-1,-Op.-46---II.-The-Death-of-Aase-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "grieg-peer-gynt-1-iii",
+      "albumKey": "grieg-peer-gynt-1",
+      "artistKey": "grieg",
+      "title": "III. Anitra's Dance",
+      "trackNumber": 3,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_III._Anitra's_Dance_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_III._Anitra%27s_Dance_%28Musopen_Symphony%29.flac",
+        "sha256": "24fbafd74ca36262b7481c01ec8ec5442119925e3bb7329af44db972c7f65026",
+        "bytes": 38024956,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 240,
+        "fileName": "Grieg---Peer-Gynt-Suite-No.-1,-Op.-46---III.-Anitra's-Dance-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "grieg-peer-gynt-1-iv",
+      "albumKey": "grieg-peer-gynt-1",
+      "artistKey": "grieg",
+      "title": "IV. In the Hall of the Mountain King",
+      "trackNumber": 4,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": "Musopen Collection public-domain release; obtained via Wikimedia Commons. Per-performance performer credit is not stated on the Commons file page.",
+      "audio": {
+        "commonsPage": "https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_(Musopen_Symphony).flac",
+        "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Grieg_-_Peer_Gynt_Suite_No._1%2C_Op._46_-_IV._In_the_Hall_of_the_Mountain_King_%28Musopen_Symphony%29.flac",
+        "sha256": "1c1be6b3e0042ee031cee42a8d151b04c78bfccf3126c4de6271e7b2fdcb6937",
+        "bytes": 25778747,
+        "mime": "audio/flac",
+        "ext": "flac",
+        "license": "Public domain",
+        "expectedDurationSec": 154,
+        "fileName": "Grieg---Peer-Gynt-Suite-No.-1,-Op.-46---IV.-In-the-Hall-of-the-Mountain-King-(Musopen-Symphony).flac.flac"
+      }
+    },
+    {
+      "key": "beethoven-symphony-9-ode-to-joy",
+      "albumKey": null,
+      "artistKey": "beethoven",
+      "title": "Symphony No. 9 in D minor, Op. 125 'Choral' - IV. Presto - Ode to Joy",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": null,
+      "audio": null,
+      "awaitingAudioNote": "No verifiable public-domain recording was available from the audited sources at seed time. Track stays in DRAFT until licensed audio exists."
+    },
+    {
+      "key": "mozart-requiem-lacrimosa",
+      "albumKey": null,
+      "artistKey": "mozart",
+      "title": "Requiem in D minor, K. 626 - Lacrimosa",
+      "trackNumber": 1,
+      "isExplicit": false,
+      "genres": [
+        "classical"
+      ],
+      "performerCredit": null,
+      "audio": null,
+      "awaitingAudioNote": "No verifiable public-domain recording was available from the audited sources at seed time. Track stays in DRAFT until licensed audio exists."
+    }
+  ],
+  "playlists": [
+    {
+      "key": "soundwave-classical-essentials",
+      "ownerKey": "editorial",
+      "title": "Soundwave Classical Essentials",
+      "description": "A curated walk through public-domain performances of Beethoven, Mozart, Chopin, Bach, Vivaldi and Grieg. Seeded demonstration playlist.",
+      "visibility": "PUBLIC",
+      "trackKeys": [
+        "beethoven-sym-5-i",
+        "vivaldi-spring-i",
+        "chopin-nocturne-op9-2",
+        "grieg-peer-gynt-1-i",
+        "mozart-nachtmusik-romanze",
+        "bach-goldberg-aria",
+        "beethoven-sym-5-iv",
+        "grieg-peer-gynt-1-iv",
+        "vivaldi-spring-iii"
+      ]
+    },
+    {
+      "key": "piano-focus",
+      "ownerKey": "editorial",
+      "title": "Piano Focus",
+      "description": "Solo keyboard works for deep focus, from public-domain recordings.",
+      "visibility": "PUBLIC",
+      "trackKeys": [
+        "bach-goldberg-aria",
+        "chopin-nocturne-op9-2",
+        "beethoven-sonata-8-ii",
+        "beethoven-sonata-8-i",
+        "beethoven-sonata-8-iii",
+        "chopin-sonata-2-ii"
+      ]
+    },
+    {
+      "key": "orchestral-horizons",
+      "ownerKey": "editorial",
+      "title": "Orchestral Horizons",
+      "description": "Symphonic showpieces and suites - dramatic, lyrical, unmistakable.",
+      "visibility": "PUBLIC",
+      "trackKeys": [
+        "mozart-sym-40-i",
+        "beethoven-sym-5-i",
+        "grieg-peer-gynt-1-ii",
+        "vivaldi-spring-ii",
+        "mozart-sym-40-iv",
+        "grieg-peer-gynt-1-iii",
+        "beethoven-sym-5-iii",
+        "mozart-sym-40-ii",
+        "vivaldi-spring-i"
+      ]
+    }
+  ],
+  "accounts": {
+    "editorial": {
+      "email": "editorial@catalog.soundwave.example",
+      "username": "soundwave-editorial",
+      "role": "LISTENER",
+      "firstName": "Soundwave",
+      "lastName": "Editorial"
+    },
+    "demoListener": {
+      "email": "listener@catalog.soundwave.example",
+      "username": "soundwave-demo-listener",
+      "role": "LISTENER",
+      "firstName": "Demo",
+      "lastName": "Listener"
+    }
+  },
+  "demoActivity": {
+    "follows": [
+      "beethoven",
+      "chopin",
+      "vivaldi"
+    ],
+    "favoriteTrackKeys": [
+      "beethoven-sym-5-i",
+      "chopin-nocturne-op9-2",
+      "grieg-peer-gynt-1-iv",
+      "vivaldi-spring-i",
+      "bach-goldberg-aria",
+      "mozart-sym-40-i"
+    ],
+    "history": [
+      {
+        "trackKey": "beethoven-sym-5-i",
+        "progressSec": 240,
+        "completed": true,
+        "daysAgo": 6
+      },
+      {
+        "trackKey": "chopin-nocturne-op9-2",
+        "progressSec": 259,
+        "completed": true,
+        "daysAgo": 5
+      },
+      {
+        "trackKey": "grieg-peer-gynt-1-iv",
+        "progressSec": 154,
+        "completed": true,
+        "daysAgo": 4
+      },
+      {
+        "trackKey": "vivaldi-spring-i",
+        "progressSec": 120,
+        "completed": false,
+        "daysAgo": 3
+      },
+      {
+        "trackKey": "bach-goldberg-aria",
+        "progressSec": 287,
+        "completed": true,
+        "daysAgo": 2
+      },
+      {
+        "trackKey": "mozart-sym-40-i",
+        "progressSec": 180,
+        "completed": false,
+        "daysAgo": 1
+      },
+      {
+        "trackKey": "vivaldi-spring-iii",
+        "progressSec": 60,
+        "completed": false,
+        "daysAgo": 0
+      }
+    ],
+    "note": "All demo activity belongs exclusively to the demo listener account and is clearly labelled demonstration data. No play counts, monthly listener counts or other public popularity metrics are fabricated; Track.playCount stays at its genuine default of 0."
+  }
+}
